@@ -1,0 +1,16 @@
+name = "steep-bonus-e72f"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ADMIN_USER = "asylium"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "steep-bonus-e72f"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

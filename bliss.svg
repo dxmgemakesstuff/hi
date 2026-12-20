@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a52c2"/><stop offset=".5" stop-color="#4b90e6"/><stop offset=".72" stop-color="#bfe1fb"/></linearGradient>
+<linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7bd436"/><stop offset=".5" stop-color="#46a51c"/><stop offset="1" stop-color="#2a7a12"/></linearGradient>
+<linearGradient id="hill2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a6e85a" stop-opacity=".55"/><stop offset="1" stop-color="#a6e85a" stop-opacity="0"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#sky)"/>
+<g filter="url(#blur)" fill="#fff" opacity=".9">
+<ellipse cx="260" cy="250" rx="190" ry="44"/><ellipse cx="380" cy="215" rx="130" ry="38"/>
+<ellipse cx="900" cy="170" rx="230" ry="46"/><ellipse cx="1040" cy="140" rx="140" ry="34"/>
+<ellipse cx="1380" cy="330" rx="200" ry="40"/><ellipse cx="600" cy="400" rx="170" ry="30"/>
+</g>
+<path d="M0 640 C 280 540, 700 500, 1080 590 S 1500 650, 1600 600 L1600 1000 L0 1000 Z" fill="url(#hill)"/>
+<path d="M0 700 C 360 600, 760 600, 1120 690 S 1500 740, 1600 700 L1600 1000 L0 1000 Z" fill="url(#hill2)"/>
+</svg>

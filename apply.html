@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#245edb">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<title>Apply – Asylium Distro</title>
+</head><body data-page="apply">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap"><nav class="nav glass" aria-label="Main">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>Asylium Distro</a>
+<div class="nav-links">
+<a href="index.html#features">Features</a><a href="index.html#plans">Plans</a><a href="index.html#faq">FAQ</a>
+<a href="login.html">Client login</a><a class="btn btn-go btn-sm" href="apply.html">Apply</a>
+</div></nav></div>
+
+<main id="main"><div class="wrap" style="max-width:760px;padding:48px 0 0">
+<h1 style="font-size:clamp(34px,5vw,52px)">Apply for Asylium Distro</h1>
+<p class="muted" style="margin:14px 0 28px;font-size:18px">Tell us about your music. A person reads every application and replies by email.</p>
+<div class="glass panel">
+<form id="apply-form" class="stack" novalidate>
+<fieldset class="f"><legend>I am applying as</legend><div class="choice">
+<label><input type="radio" name="type" value="artist" checked>An artist</label>
+<label><input type="radio" name="type" value="label">A label</label></div></fieldset>
+<div class="f2">
+<div class="f"><label for="name">Your name</label><input class="field" id="name" name="name" autocomplete="name"></div>
+<div class="f"><label for="email">Email</label><input class="field" id="email" name="email" type="email" autocomplete="email"></div>
+</div>
+<div class="f"><label for="project">Artist or label name</label><input class="field" id="project" name="project"></div>
+<div class="f"><label for="link">Link to your music</label><input class="field" id="link" name="link" placeholder="Spotify, SoundCloud or catalog link"></div>
+<div class="f"><label for="about">Anything we should know? (optional)</label><textarea class="field" id="about" name="about" placeholder="Release plans, catalog size, where your music is today"></textarea></div>
+<fieldset class="f"><legend>Plan</legend><div class="choice">
+<label><input type="radio" name="plan" value="monthly">Monthly, $9.99</label>
+<label><input type="radio" name="plan" value="yearly" checked>Yearly, $100</label></div></fieldset>
+<div class="choice"><label><input type="checkbox" name="terms" value="yes">I own or control the rights to the music I'll submit.</label></div>
+<div id="apply-err" class="msg err" role="alert" tabindex="-1" hidden></div>
+<button class="btn btn-go" type="submit">Send application</button>
+</form>
+<div id="apply-done" tabindex="-1" hidden style="display:flex;flex-direction:column;gap:16px"><h2>Application sent</h2><p class="muted">Thanks. We'll read it and email you with a decision.</p><a class="btn" href="index.html" style="align-self:flex-start">Back to the site</a></div>
+</div></div></main>
+<footer class="taskbar">
+<a class="start" href="index.html"><i aria-hidden="true"></i>start</a>
+<div class="partners"><span>Delivery partner</span>
+<a class="partner" href="https://audiosalad.com/" target="_blank" rel="noopener"><img src="assets/audiosalad.png" alt="AudioSalad"></a></div>
+<div class="tray"><span>© 2026 Asylium Distro</span><a href="apply.html">Apply</a><a href="login.html">Login</a></div>
+</footer>
+</body></html>

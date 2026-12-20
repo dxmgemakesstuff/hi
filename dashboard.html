@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#080b13">
+<link rel="stylesheet" href="dash.css?v=4"><script src="app.js?v=4" defer></script><script src="catalog.js?v=4" defer></script>
+<title>Overview – Asylium Distro</title>
+</head>
+<body data-page="dashboard" data-require="user" data-theme="clean">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<aside class="side">
+  <a class="brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>ASYLIUM<span class="brand-sub">DISTRIBUTION PORTAL</span></span></a>
+  <div class="nav-label">WORKSPACE</div>
+  <nav aria-label="Dashboard">
+    <a class="nl" href="dashboard.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg> Overview</a>
+    <a class="nl" href="releases.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg> Releases</a>
+    <a class="nl" href="delivery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg> Store delivery</a>
+  </nav>
+  <div class="nav-label nav-label-lower">ACCOUNT</div>
+  <nav aria-label="Account">
+    <a class="nl" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg> API & settings</a>
+    <p class="grp" data-admin-only hidden>ADMINISTRATION</p>
+    <a class="nl" href="admin.html" data-admin-only hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg> Applications</a>
+  </nav>
+  <div class="side-foot">
+    <a class="nl" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0-18"/></svg> Visit website</a>
+    <div class="me"><span class="av" data-initial></span><span><b data-user></b><small data-role></small></span></div>
+    <button class="nl" data-logout><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Sign out</button>
+  </div>
+</aside>
+<main class="main" id="main">
+  <header class="topbar"><div><span class="eyebrow">YOUR LABEL WORKSPACE</span><h1>Overview</h1><p class="sub">Everything happening across your music, in one place.</p></div><div class="top-actions"><span class="secure-pill"><i></i> Secure workspace</span><a class="btn btn-go" href="releases.html#new"><span>＋</span> Create release</a></div></header>
+
+  <section class="hero-panel">
+    <div class="hero-copy"><span class="hero-kicker"><i></i> ASYLIUM DISTRIBUTION</span><h2>Your music.<br><em>Everywhere it belongs.</em></h2><p>Manage your catalog, prepare releases and follow delivery progress across your selected music platforms.</p><div class="hero-actions"><a class="btn btn-light" href="releases.html#new">Start a release <span>↗</span></a><a class="hero-link" href="settings.html">Connect your catalog API <span>→</span></a></div></div>
+    <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orb-shadow"></div><div class="orb"><div class="orb-core"></div><div class="orb-shine"></div></div><div class="orbit-node node-a"></div><div class="orbit-node node-b"></div><div class="orbit-node node-c"></div><div class="art-caption"><span>CATALOG</span><b>IN MOTION</b></div></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+  </section>
+
+  <section class="stats" aria-label="Catalog summary">
+    <article class="stat"><span class="stat-icon">◈</span><span class="stat-label">Total releases</span><b id="k-total">—</b><small>In your catalog</small></article>
+    <article class="stat"><span class="stat-icon">↗</span><span class="stat-label">Live releases</span><b id="k-live">—</b><small>Marked live</small></article>
+    <article class="stat"><span class="stat-icon">◷</span><span class="stat-label">In review</span><b id="k-review">—</b><small>Awaiting review</small></article>
+    <article class="stat"><span class="stat-icon">◎</span><span class="stat-label">Live store listings</span><b id="k-stores">—</b><small>Confirmed store links</small></article>
+  </section>
+
+  <section class="content-grid">
+    <div class="content-main">
+      <div class="section-head"><div><span class="eyebrow">YOUR MUSIC</span><h2>Recent releases</h2></div><a class="text-link" href="releases.html">View catalog <span>→</span></a></div>
+      <div id="recent" class="covers"><div class="loading-card">Loading your catalog…</div></div>
+    </div>
+    <aside class="quick-panel">
+      <span class="eyebrow">QUICK ACCESS</span><h2>Keep things moving.</h2>
+      <a class="quick-link" href="releases.html#new"><span class="quick-icon">＋</span><span><b>Submit a release</b><small>Build a new single, EP or album</small></span><i>↗</i></a>
+      <a class="quick-link" href="settings.html"><span class="quick-icon">⌘</span><span><b>Import a catalog</b><small>Connect through your private API key</small></span><i>↗</i></a>
+      <a class="quick-link" href="delivery.html"><span class="quick-icon">⇧</span><span><b>Track delivery</b><small>See store-by-store progress</small></span><i>↗</i></a>
+      <div class="quick-note"><span class="note-dot"></span><span>Catalog data updates when releases are created, imported or updated through the API.</span></div>
+    </aside>
+  </section>
+
+  <section class="store-section">
+    <div class="section-head"><div><span class="eyebrow">DISTRIBUTION NETWORK</span><h2>Store destinations</h2><p class="section-sub">Platforms available for release delivery.</p></div><a class="text-link" href="delivery.html">Delivery overview <span>→</span></a></div>
+    <div id="tiles" class="tiles"><div class="loading-card">Loading store destinations…</div></div>
+    <p class="fine-print">Store availability is not the same as a live listing. Delivery progress appears after a release is approved and your delivery partner or admin reports its status.</p>
+  </section>
+  <footer class="foot"><span>ASYLIUM DISTRO</span><span>Independent music. Global reach.</span><span class="footer-year">© 2026</span></footer>
+</main></div>
+</body></html>

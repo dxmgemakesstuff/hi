@@ -1,0 +1,27 @@
+{
+  "releases": [
+    {
+      "external_id": "old-distributor-release-id",
+      "title": "Your release title",
+      "artist": "Artist name",
+      "type": "single",
+      "release_date": "2027-01-15",
+      "upc": "123456789012",
+      "genre": "Electronic",
+      "label": "Your label",
+      "artwork_url": "https://example.com/cover.jpg",
+      "tracks": [
+        {
+          "title": "Track title",
+          "isrc": "USABC2700001",
+          "explicit": false
+        }
+      ],
+      "stores": [
+        "Spotify",
+        "Apple Music"
+      ],
+      "status": "draft"
+    }
+  ]
+}

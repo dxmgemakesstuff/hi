@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#245edb">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<title>Admin – Asylium Distro</title>
+</head><body data-page="admin" data-require="admin">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap"><nav class="nav glass" aria-label="Main">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>Asylium Distro</a>
+<div class="nav-links">
+<a href="dashboard.html">Dashboard</a><a href="admin.html">Admin</a>
+<span class="muted" style="padding:0 10px">Signed in: <b data-user></b></span>
+<button class="btn btn-sm" data-logout>Log out</button>
+</div></nav></div>
+
+<main id="main"><div class="wrap app">
+<aside class="glass side" aria-label="Admin menu"><div class="muted" style="padding:8px 12px 12px;font-size:14px">Signed in as<div style="font-size:18px;font-weight:600;color:#fff" data-user></div><div style="margin-top:4px">Role: Admin</div></div>
+<a class="btn" href="admin.html" aria-current="page" style="justify-content:flex-start">Applications</a>
+<a class="btn" href="dashboard.html" style="justify-content:flex-start;border-color:transparent;background:transparent">Client dashboard</a>
+<a class="btn" href="index.html" style="justify-content:flex-start;border-color:transparent;background:transparent">View site</a>
+<button class="btn" data-logout style="justify-content:flex-start;margin-top:12px">Log out</button></aside>
+<div class="app-main">
+<div class="head"><h1 style="font-size:clamp(32px,4vw,44px)">Applications</h1><button class="btn btn-sm" id="export-csv">Export CSV</button></div>
+<div class="stats">
+<div class="glass stat"><span>Pending review</span><b id="s-pending">0</b></div>
+<div class="glass stat"><span>Approved clients</span><b id="s-approved">0</b></div>
+<div class="glass stat"><span>Monthly recurring (est.)</span><b id="s-mrr">$0.00</b></div>
+<div class="glass stat"><span>Yearly plans billed</span><b id="s-yearly">$0.00</b></div></div>
+<div id="creds" class="msg ok creds" tabindex="-1" hidden></div>
+<div class="tabs" role="group" aria-label="Filter applications">
+<button class="btn btn-sm" data-filter="all" aria-pressed="true">All</button><button class="btn btn-sm" data-filter="pending" aria-pressed="false">Pending</button><button class="btn btn-sm" data-filter="approved" aria-pressed="false">Approved</button><button class="btn btn-sm" data-filter="rejected" aria-pressed="false">Rejected</button></div>
+<div class="glass tbl" id="app-table" hidden><table><caption class="skip">Applications</caption><thead><tr><th scope="col">Applicant</th><th scope="col">Type</th><th scope="col">Project</th><th scope="col">Plan</th><th scope="col">Applied</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead><tbody id="app-rows"></tbody></table></div>
+<div class="glass empty" id="app-empty" style="border-radius:24px"><p id="empty-text"></p></div>
+<h2 style="font-size:28px;margin-top:16px">Clients</h2>
+<div class="glass tbl" id="cl-table" hidden><table><caption class="skip">Clients</caption><thead><tr><th scope="col">Username</th><th scope="col">Email</th><th scope="col">Plan</th><th scope="col">Account</th><th scope="col">Actions</th></tr></thead><tbody id="cl-rows"></tbody></table></div>
+<div class="glass empty" id="cl-empty" style="border-radius:24px"><p>Approved applicants appear here with their login.</p></div>
+</div></div></main>
+<footer class="taskbar">
+<a class="start" href="index.html"><i aria-hidden="true"></i>start</a>
+<div class="partners"><span>Delivery partner</span>
+<a class="partner" href="https://audiosalad.com/" target="_blank" rel="noopener"><img src="assets/audiosalad.png" alt="AudioSalad"></a></div>
+<div class="tray"><span>© 2026 Asylium Distro</span><a href="apply.html">Apply</a><a href="login.html">Login</a></div>
+</footer>
+</body></html>
